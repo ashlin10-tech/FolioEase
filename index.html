@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FolioEase | Create Your Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FOLIOEASE FAVICON -->
+    <link rel="icon" type="image/png"
+          href="images/folioease-logo.png">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <a href="#home" class="logo">
+        <img src="images/folioease-logo.png"
+             alt="FolioEase Logo">
+    </a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#create">Create Portfolio</a>
+    </nav>
+
+    <a href="#create" class="talk-btn">Get Started ↗</a>
+</header>
+
+
+<!-- LANDING PAGE -->
+<section class="hero" id="home">
+
+    <div class="animated-background">
+        <span class="gradient-blob blob-one"></span>
+        <span class="gradient-blob blob-two"></span>
+        <span class="gradient-blob blob-three"></span>
+    </div>
+
+    <div class="hero-content">
+
+        <span class="availability">
+            ✦ YOUR PERSONAL SPACE ON THE WEB
+        </span>
+
+        <h1>Build a portfolio that feels
+            <span>like you.</span>
+        </h1>
+
+        <p>
+            Turn your skills, projects and achievements into a beautiful
+            digital portfolio. Choose your style, add your details and
+            create your own professional space.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#create" class="primary-btn">
+                Create My Portfolio ↗
+            </a>
+
+            <a href="#features" class="secondary-btn">
+                Explore Features
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <div class="image-frame">
+            <img src="profile.jpg"
+                 alt="Portfolio preview"
+                 onerror="this.src='https://placehold.co/400x500/f5d9d2/76545b?text=Your+Photo'">
+        </div>
+
+        <div class="floating-note">
+            ✦ Your story. Your style.
+        </div>
+
+    </div>
+
+</section>
+
+
+<div class="scroll-text">SCROLL TO EXPLORE ↓</div>
+
+
+<!-- ABOUT -->
+<section id="about" class="intro-section">
+
+    <div class="section-heading">
+        <p>DESIGNED FOR YOU</p>
+        <h2>Your work deserves a
+            <span>beautiful space.</span>
+        </h2>
+    </div>
+
+    <p class="section-description">
+        Whether you are a student, developer, designer or creative thinker,
+        create a portfolio that introduces you and showcases what you can do.
+        No complicated setup. Just add your details and build.
+    </p>
+
+</section>
+
+
+<!-- FEATURES -->
+<section id="features" class="features-section">
+
+    <div class="section-heading">
+        <p>WHAT YOU CAN CREATE</p>
+        <h2>Everything in <span>one place.</span></h2>
+    </div>
+
+    <div class="feature-grid">
+
+        <article class="feature-card">
+            <span>✦</span>
+            <h3>Personal Profile</h3>
+            <p>Introduce yourself with your photo, education and bio.</p>
+        </article>
+
+        <article class="feature-card">
+            <span>⌘</span>
+            <h3>Project Showcase</h3>
+            <p>Add multiple projects, descriptions, images and links.</p>
+        </article>
+
+        <article class="feature-card">
+            <span>✧</span>
+            <h3>Certifications</h3>
+            <p>Display your certificates and achievements beautifully.</p>
+        </article>
+
+        <article class="feature-card">
+            <span>◈</span>
+            <h3>Unique Templates</h3>
+            <p>Choose from six layouts with different visual styles.</p>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- PORTFOLIO FORM -->
+<section id="create" class="create-section">
+
+    <div class="section-heading">
+        <p>LET'S BUILD SOMETHING</p>
+        <h2>Create your <span>portfolio.</span></h2>
+    </div>
+
+    <p class="section-description form-intro">
+        Fill in your details below. You can add as many projects and
+        certifications as you want.
+    </p>
+
+
+    <form id="portfolioForm">
+
+        <h3>01. Personal Information</h3>
+
+        <label for="name">Full Name *</label>
+        <input type="text" id="name"
+               placeholder="Enter your name" required>
+
+        <label for="profession">Profession / Role *</label>
+        <input type="text" id="profession"
+               placeholder="e.g. Computer Science Student" required>
+
+        <label for="photo">Profile Photo</label>
+        <input type="file" id="photo" accept="image/*">
+        <p class="form-hint">Choose a clear profile photo.</p>
+
+        <label for="aboutMe">About Me *</label>
+        <textarea id="aboutMe"
+                  placeholder="Write a short introduction about yourself..."
+                  required></textarea>
+
+
+        <h3>02. Education</h3>
+
+        <label for="college">College / Institution</label>
+        <input type="text" id="college" placeholder="College name">
+
+        <label for="degree">Degree / Course</label>
+        <input type="text" id="degree"
+               placeholder="e.g. B.E. Computer Science and Engineering">
+
+        <label for="graduation">Graduation Year</label>
+        <input type="text" id="graduation" placeholder="e.g. 2028">
+
+
+        <h3>03. Skills</h3>
+
+        <label for="userSkills">Your Skills *</label>
+        <textarea id="userSkills"
+                  placeholder="HTML, CSS, JavaScript, Java, Python..."
+                  required></textarea>
+
+        <p class="form-hint">
+            Separate each skill using a comma.
+        </p>
+
+
+        <h3>04. Projects</h3>
+
+        <p class="form-hint">
+            Add your academic, personal or internship projects.
+        </p>
+
+        <div id="projectFields">
+
+            <div class="dynamic-entry project-entry">
+
+                <label>Project Name</label>
+                <input type="text" class="project-name"
+                       placeholder="Project name">
+
+                <label>Description</label>
+                <textarea class="project-description"
+                          placeholder="Describe your project"></textarea>
+
+                <label>Technologies Used</label>
+                <input type="text" class="project-technologies"
+                       placeholder="HTML, CSS, JavaScript">
+
+                <label>Project Screenshot</label>
+                <input type="file" class="project-image"
+                       accept="image/*">
+
+                <label>Project Link</label>
+                <input type="url" class="project-link"
+                       placeholder="https://...">
+
+                <button type="button" class="remove-entry-btn">
+                    Remove Project
+                </button>
+
+            </div>
+
+        </div>
+
+        <button type="button" class="add-entry-btn" id="addProject">
+            + Add Another Project
+        </button>
+
+
+        <h3>05. Certifications</h3>
+
+        <p class="form-hint">
+            Showcase your courses, workshops and certificates.
+        </p>
+
+        <div id="certificateFields">
+
+            <div class="dynamic-entry certificate-entry">
+
+                <label>Certificate Name</label>
+                <input type="text" class="certificate-name"
+                       placeholder="Certificate title">
+
+                <label>Issuing Organization</label>
+                <input type="text" class="certificate-issuer"
+                       placeholder="Organization name">
+
+                <label>Year</label>
+                <input type="text" class="certificate-year"
+                       placeholder="2026">
+
+                <label>Certificate Image</label>
+                <input type="file" class="certificate-image"
+                       accept="image/*">
+
+                <label>Certificate Link</label>
+                <input type="url" class="certificate-link"
+                       placeholder="https://...">
+
+                <button type="button" class="remove-entry-btn">
+                    Remove Certificate
+                </button>
+
+            </div>
+
+        </div>
+
+        <button type="button" class="add-entry-btn"
+                id="addCertificate">
+            + Add Another Certificate
+        </button>
+
+
+        <h3>06. Choose Your Design</h3>
+
+        <label for="templateSelect">Portfolio Layout</label>
+
+        <select id="templateSelect">
+            <option value="elegant">Soft & Elegant</option>
+            <option value="professional">Professional</option>
+            <option value="developer">Dark Developer</option>
+            <option value="minimal">Minimal</option>
+            <option value="creative">Creative</option>
+            <option value="glass">Glassmorphism</option>
+        </select>
+
+        <label for="themeSelect">Colour Theme</label>
+
+        <select id="themeSelect">
+            <option value="pink">Pink & Peach</option>
+            <option value="blue">Blue</option>
+            <option value="dark">Dark</option>
+            <option value="minimal">Neutral</option>
+        </select>
+
+
+        <h3>07. Contact Details</h3>
+
+        <label for="email">Email</label>
+        <input type="email" id="email"
+               placeholder="yourname@email.com">
+
+        <label for="linkedin">LinkedIn Profile</label>
+        <input type="url" id="linkedin"
+               placeholder="https://linkedin.com/in/username">
+
+        <label for="github">GitHub Profile</label>
+        <input type="url" id="github"
+               placeholder="https://github.com/username">
+
+
+        <div class="form-actions">
+
+            <button type="button" class="preview-btn"
+                    id="previewButton">
+                Live Preview
+            </button>
+
+            <button type="submit" class="generate-btn">
+                Generate Portfolio ↗
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+
+
+<!-- LIVE PREVIEW -->
+<section id="livePreview" hidden>
+
+    <div class="section-heading">
+        <p>YOUR DESIGN</p>
+        <h2>Live <span>Preview</span></h2>
+    </div>
+
+    <div class="preview-content"></div>
+
+    <div class="preview-actions">
+
+        <button type="button" class="secondary-action-btn"
+                id="editFromPreview">
+            ← Edit Details
+        </button>
+
+        <button type="button" class="generate-btn"
+                id="generateFromPreview">
+            Generate Portfolio
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- GENERATED PORTFOLIO -->
+<section id="generatedPortfolio" hidden>
+
+    <div class="section-heading">
+        <p>YOUR PORTFOLIO IS READY</p>
+        <h2>Made <span>by you.</span></h2>
+    </div>
+
+    <div class="generated-content"></div>
+
+    <div class="portfolio-actions">
+
+        <button type="button" id="editPortfolio">
+            Edit Portfolio
+        </button>
+
+        <button type="button" id="downloadPortfolio">
+            Download Portfolio
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- FOLIOEASE FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+
+            <a href="#home" class="footer-logo">
+                <img src="images/folioease-logo.png"
+                     alt="FolioEase Logo">
+            </a>
+
+            <p class="footer-tagline">
+                Create. Customize. Showcase.
+            </p>
+
+            <p class="footer-description">
+                A simple and beautiful way to turn your
+                skills, projects and achievements into
+                your personal portfolio.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Explore</h3>
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#create">Create Portfolio</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Connect</h3>
+
+            <a href="https://www.linkedin.com/"
+               target="_blank" rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/"
+               target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            <a href="https://www.instagram.com/"
+               target="_blank" rel="noopener noreferrer">
+                Instagram
+            </a>
+
+            <a href="mailto:hello@example.com">
+                Contact
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>© 2026 FolioEase. All rights reserved.</p>
+
+        <p>
+            Made with <span>♥</span> for your creativity
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
